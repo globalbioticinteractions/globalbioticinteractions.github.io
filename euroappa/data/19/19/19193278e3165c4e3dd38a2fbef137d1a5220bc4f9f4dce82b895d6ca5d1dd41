@@ -1,0 +1,20 @@
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#SoftwareAgent> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Agent> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<https://preston.guoda.bio> <http://purl.org/dc/terms/description> "Preston is a software program that finds, archives and provides access to biodiversity datasets."@en <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Activity> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> <http://purl.org/dc/terms/description> "Drivdal et al. (2025). D9.1 Data Management Plan – Version 1"@en <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> <http://www.w3.org/ns/prov#startedAtTime> "2026-12-15T08:32:52.779Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> <http://www.w3.org/ns/prov#wasStartedBy> <https://preston.guoda.bio> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<https://doi.org/10.5281/zenodo.1410543> <http://www.w3.org/ns/prov#usedBy> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<https://doi.org/10.5281/zenodo.1410543> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/dc/dcmitype/Software> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<https://doi.org/10.5281/zenodo.1410543> <http://purl.org/dc/terms/bibliographicCitation> "Jorrit Poelen, Icaro Alzuru, & Michael Elliott. 2018-2026. Preston: a biodiversity dataset tracker (Version 0.11.10-SNAPSHOT@8c6828aa6e78f0bf40c4163537e669be303f1546) [Software]. Zenodo. https://doi.org/10.5281/zenodo.1410543"@en <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<urn:uuid:0659a54f-b713-4f86-a917-5be166a14110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<urn:uuid:0659a54f-b713-4f86-a917-5be166a14110> <http://purl.org/dc/terms/description> "A biodiversity dataset graph archive."@en <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<hash://sha256/498eeb2476e9689c9f0c7cf49a7edbdab4c5b4de1c13ab02e4b73245e8a6d8c2> <http://www.w3.org/ns/prov#usedBy> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> .
+<hash://sha256/9de545a7b62157af2ad2dd255700c2d22b8ec8c6a72a38bbe11db37a4734935f> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> <urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> .
+<hash://sha256/9de545a7b62157af2ad2dd255700c2d22b8ec8c6a72a38bbe11db37a4734935f> <http://www.w3.org/ns/prov#qualifiedGeneration> <urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> <urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> .
+<urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> <http://www.w3.org/ns/prov#generatedAtTime> "2026-12-15T08:32:54.649Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> .
+<urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Generation> <urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> .
+<urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> <http://www.w3.org/ns/prov#wasInformedBy> <urn:uuid:c0052fb7-0a64-4a88-a464-8eb3f43f50d7> <urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> .
+<urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> <http://www.w3.org/ns/prov#used> <https://butterfly-europe.eu/en/wp-content/uploads/2025/09/Butterfly_D9pnt1_DMP_final.pdf> <urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> .
+<https://butterfly-europe.eu/en/wp-content/uploads/2025/09/Butterfly_D9pnt1_DMP_final.pdf> <http://purl.org/pav/hasVersion> <hash://sha256/9de545a7b62157af2ad2dd255700c2d22b8ec8c6a72a38bbe11db37a4734935f> <urn:uuid:f52c23bd-00fb-4429-85df-cc618e2e11d2> .

@@ -1,0 +1,20 @@
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#SoftwareAgent> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Agent> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<https://preston.guoda.bio> <http://purl.org/dc/terms/description> "Preston is a software program that finds, archives and provides access to biodiversity datasets."@en <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Activity> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> <http://purl.org/dc/terms/description> "Snapshot of EuroAPPA use cases"@en <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> <http://www.w3.org/ns/prov#startedAtTime> "2026-12-15T08:33:08.131Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> <http://www.w3.org/ns/prov#wasStartedBy> <https://preston.guoda.bio> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<https://doi.org/10.5281/zenodo.1410543> <http://www.w3.org/ns/prov#usedBy> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<https://doi.org/10.5281/zenodo.1410543> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/dc/dcmitype/Software> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<https://doi.org/10.5281/zenodo.1410543> <http://purl.org/dc/terms/bibliographicCitation> "Jorrit Poelen, Icaro Alzuru, & Michael Elliott. 2018-2026. Preston: a biodiversity dataset tracker (Version 0.11.10-SNAPSHOT@8c6828aa6e78f0bf40c4163537e669be303f1546) [Software]. Zenodo. https://doi.org/10.5281/zenodo.1410543"@en <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<urn:uuid:0659a54f-b713-4f86-a917-5be166a14110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<urn:uuid:0659a54f-b713-4f86-a917-5be166a14110> <http://purl.org/dc/terms/description> "A biodiversity dataset graph archive."@en <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<hash://sha256/0f19fe2aeff65f34d74598b3084415da8bd3a752c72775aa7e8ebe3a0a0d840b> <http://www.w3.org/ns/prov#usedBy> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> .
+<hash://sha256/992cb3cfae955136f8c78425425df2a47b38af0955cc2e77303f161f209ddfb1> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> <urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> .
+<hash://sha256/992cb3cfae955136f8c78425425df2a47b38af0955cc2e77303f161f209ddfb1> <http://www.w3.org/ns/prov#qualifiedGeneration> <urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> <urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> .
+<urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> <http://www.w3.org/ns/prov#generatedAtTime> "2026-12-15T08:33:10.628Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> .
+<urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Generation> <urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> .
+<urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> <http://www.w3.org/ns/prov#wasInformedBy> <urn:uuid:c6be0a39-5128-4c6b-9863-e391fa2cf55e> <urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> .
+<urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> <http://www.w3.org/ns/prov#used> <https://cloud.butterfly-europe.eu/public.php/dav/files/gdtwJsfTddCXd85/> <urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> .
+<https://cloud.butterfly-europe.eu/public.php/dav/files/gdtwJsfTddCXd85/> <http://purl.org/pav/hasVersion> <hash://sha256/992cb3cfae955136f8c78425425df2a47b38af0955cc2e77303f161f209ddfb1> <urn:uuid:a995a98c-a125-425b-a89f-887ab73ca631> .

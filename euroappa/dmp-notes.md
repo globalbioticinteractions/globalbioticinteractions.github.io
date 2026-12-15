@@ -2,7 +2,132 @@
 
 **Action items are highlighted**
 
-**Date:** 2026-01-16 (Friday)
+(note: follow up Sanja from WP4 some questions on publishing metadata for delphi survey) 
+
+# 2026-11-04
+
+**Attendees: Jeff, Jeroen, Elnaz, Laura, Cala, Nilgun, Finn, Fabrice, Jorrit, Elsa, Leonidas**
+
+Agenda: Planning MidTerm Data Management Plan (DMP) (due month 24). 
+
+- What should the 2\. Version should contain   
+- How get an overview of what data has already been collected \- \- following up Table 1 and 2 in the first DMP [Butterfly Data Management Plan \- Version 1](https://butterfly-europe.eu/en/wp-content/uploads/2025/09/Butterfly_D9pnt1_DMP_final.pdf)    
+- Follow up on how data review is going  
+- Ethics issues
+
+Notes:
+
+- Jorrit: In ProPoll soil had discussion on DMP \- how to get the data that has been produced into a registry \- the DMP is part of the registry. Facilitated a workshop \- had nice discussions in the group \- how the context impacts on these issues . With a prototype for a dataset registry available at  [https\://propollsoil.github.io/](https://propollsoil.github.io/) . For the "data literacy workbench" \- [https\://codeberg.org/jhpoelen/data-literacy-workbench](https://codeberg.org/jhpoelen/data-literacy-workbench) . you can find the sources for the registry prototype at [https\://codeberg.org/propollsoil/dataset-registry](https://codeberg.org/propollsoil/dataset-registry) with a mirror at [https\://gihub.com/propollsoil/dataset-registry](https://gihub.com/propollsoil/dataset-registry) .   
+- Nilgun \- also reminds that a milestone is a dataset, we promised to review this internally \- we need to discuss how we can create this p  
+- Cala: Last time we discussed the data registry idea for Propollsoil, but at the time it was not ready but now it is. Perhaps send a form they could fill out. Also creating meta data   
+- Jorrit presents a way to collect key information for data collected already or that will be collected in the future via a ReadMe file in GitHub. It combines human and computer readable text.   
+- Nilgun: maybe in our second version we can move towards this direction? If we want to do something like this for Butterfly \- what would it take?  
+- Jorrit: Most of the work is to fill out the forms. From my end, most of the work to share how it works   
+- Nilgun \- maybe we can have a demo about it at the AGM  
+- Elnaz has put something on GitHub already and is familiar with it  
+- Jeff: The initial registration is different, that will be unfamiliar. Has not done it, but impression it is relatively new and there might be some resistance. Also, data collection ad designs change, so there need to be some flexibility  
+- Cala: People also not familiar with metadata files, so it needs to look simple. But the project has also advanced   
+- Fabrice: Agrees to Cala. On the review process, the data collected in the field will be used by others \- create link between the collector and the user   
+- Finn: Making it easy is important, if we write who will be the reviewer we would be one step ahead. Furthermore, in the first version of the DMP we said we would do interdisciplinary reviews, as written: *To ensure that the datasets generated are usable, reusable, interoperable, and understandable across disciplines, the Butterfly consortium aims to establish a system for interdisciplinary review of each other's datasets (Figure 1). This implies that, if we have ecological data, we should strive to include at least one social or humanities scholar in the internal review, to ensure the data is understandable to others outside the experts’ field.* This adds a different layer in the review process.   
+- Leonidas: Waiting from Ivan and LL leaders . Issue on sensitive and non-anonyminised data (or only pseudo anonymised   
+- Jorrit: It does not have to go via GitHub, we can make this an email or docx document, making it easily accessible for everyone. Only publish the Metadata, not the data itself. You can include a link or a description where the data is. The focus should be on the metadata and reviewer.  
+- Nilgun: worried about the timeline \-   
+- Jorrit: Two separate things: the document and the list (also all the things we are planning to do)   
+- Check Proton   
+- Laura put the old one into googleforms and identify points and sections that need work   
+- Cala: Continue at the EuroAPPA meeting tomorrow . For the meeting in Milan \- a proper workshop where \- the DMP does not have to have the registry but only a link to it.
+
+EuroAPPA meeting link (tomorrow, 05 November): 
+
+**Microsoft Teams meeting**
+
+**Join:** [https\://teams.microsoft.com/meet/35900777448443?p=di9wfZDveJtR2CuOg9](https://teams.microsoft.com/meet/35900777448443?p=di9wfZDveJtR2CuOg9)
+
+Meeting ID: 359 007 774 484 43
+
+Passcode: WQ6sM94p
+
+(note after meeting: 
+
+- WP1&3 upcoming milestones datasets (TUM sahra)  
+- Pilar tried to access meeting but did not manage  
+- Katharina could not join but was interested  
+- Lint to EuroAPPA rolling meeting notes where DMP discussion continued on the 5th of november 2026 [EuroAPPA meeting notes \- Google Dokumenter](https://docs.google.com/document/d/1MDfcQESQh9abAxIhAs4gCRi88SnTP0s39bscvsREgto/edit?tab=t.0#heading=h.1t8zfqjax87q) 
+
+# 2026-05-26
+
+**Attendees:** Cala, Laura, Mirella, Jorrit
+
+- Deadline for DMP version 2: End of February 2027\. Aim for december 2026?
+
+Agenda:
+
+- Introductions  
+- Does the DMP actually work?   
+- Plan and who does what
+
+How keep track of things? Jorrit: In PropollSoil \- a registry of datasets (in Excel?) and WP leaders responsible for keeping and updating it. Each annual meeting we check this. You cannot publish 
+
+Cala: We are designing a simple spreadsheet for that \- so we can use this is Butterfly too. 
+
+Laura: Take it up in next Executive board meeting? 
+
+Jorrit \- In propollsoil a series of data management workshop \- 
+
+Mirella \- Also think it should be discussed internally at UiB as coordinator organisation \- it may be difficult to introduce extra tasks to partners
+
+Cala: Maybe more informal than Propollsoil \- bring it to the management meeting 
+
+Jorrit \- maybe just update the table \- the idea of table is that it contains the information needed to create a list of citations to datasets produced in the project. So, in a way, this is a start of a data paper describing all data produced in Butterfly and this start is the list of references. Minimal information needed \- authors (corresponding author), title, publisher, abstract, date of publication, etc. 
+
+Cala: Registry adapt to DMP \- How to comply with the FAIR etc , add link to Zenodo page 
+
+Jorrit: Imagine that registry can have links to meeting notes of the data review \- 
+
+Laura: Difficult to get overview without registry, but an internal survey also an option (or addition)
+
+Jorrit: Maybe create a draft registry and then circulate it with a survey to everyone in the Butterfly 
+
+Mirella \- still a little concerned about the extra workload; and all WPs do not produce datasets 
+
+Jorrit: Reminds that FAIR not the same as open
+
+Cala: People maybe to busy for too much review, but registry good idea because it will make people re-visit the DMP  
+
+Jorrit: In WorldFair \- different level of openness \- including data and metadata that are not publicly available 
+
+Cala: Board approval (for a registry and survey) is good, but It will not be in place yet.
+
+Jorrit: Proposal to board: We need a list, here is a suggestion. As to board: how do you think we can make it more complete 
+
+Mirella: In mid-term report there is a point that need to be filled out on data progress (Nigun explained it in last executive board meeting and also in PI meeting in May). It might be possible to combine efforts with this, i.e. ask more detail in that spread sheet that Nilgun is preparing any case.
+
+(Laura to ask Nilgun about this\!) 
+
+When next meeting? Get the list started soon, so maybe in June. Astrid will produce a draft for Propollsoil \- and we can have a meeting after this. Cala will let us know 
+
+# 2026-06-22
+
+**Email update from Cala to Laura:** 
+
+   
+**From:** Maria Clara Castellanos  
+ **Sent:** 22 June 2026 16:05  
+ **To:** Laura Elisabet Drivdal \<laura.drivdal@uib.no\>  
+ **Cc:** jhpoelen \<jhpoelen@jhpoelen.nl\>  
+ **Subject:** Butterly DMP  
+   
+Hi Laura,  
+   
+I didn’t forget about the question following up our DMP-related meeting, concerning probably reusing some of ProPollSoil’s dataset registry resources for use in Butterfly.  
+The delay was that this turns out not to be very straightforward, as the decision on how to do this in ProPollSoil is not clear so the registry/metadata templates will not be available for a while.  
+In short, we will need to make a decision about this independently if we want a quick decision, or wait until ProPollSoil’s DMP is published later on (initially probably without templates).  
+So perhaps something to discuss the next time we meet about the DMP?  
+   
+All the best  
+Cala
+
+# 2026-01-16
 
 **Start Time:** 13:00 CEST / 06:00 (MDT)
 
@@ -120,9 +245,9 @@ Laura prepares the 20 minutes and everyone can add/give comments next week. It w
   References 
 
 
-  \[1\] Drivdal, L. , Poelen, J.H., Balaine, L., Miettinen, M., Diniz, U.      M., Balfour, N. J., Castellanos, M. C., Ollerton, J., Gallai, N.,      Delso, N. S., van der Sluijs., J. (2025). D9.1 – Data Management      Plan – Version 1\. Available at: https://butterfly-europe.eu/deliverable-9-1-data-management-plan-dmp-first-version/ hash://sha256/9de545a7b62157af2ad2dd255700c2d22b8ec8c6a72a38bbe11db37a4734935f
+  \[1\] Drivdal, L. , Poelen, J.H., Balaine, L., Miettinen, M., Diniz, U.      M., Balfour, N. J., Castellanos, M. C., Ollerton, J., Gallai, N.,      Delso, N. S., van der Sluijs., J. (2025). D9.1 – Data Management      Plan – Version 1\. Available at: https\://butterfly-europe.eu/deliverable-9-1-data-management-plan-dmp-first-version/ hash://sha256/9de545a7b62157af2ad2dd255700c2d22b8ec8c6a72a38bbe11db37a4734935f
 
-**Date:** Aug 5, 2025 (Tuesday)
+**2025-08-05** (Tuesday)
 
 **Start Time:** 14:00 CEST / 06:00 (MDT)
 
@@ -133,7 +258,7 @@ Laura Elisabet Drivdal (LD),Nilgun Kulan (NK), Lorraine Balaine (LB), Jeroen van
 
 **Link to DMP:** 
 
-[https://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0](https://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0)
+[https\://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0](https://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0)
 
 **Next Meeting: TODO**
 
@@ -149,7 +274,7 @@ Laura is planning to add previous meeting notes to this document.
 
 Laura submits DMP to reviewers (Ivan Meeus, Kjersti Hasle Enerstvedt) on Friday 8 Aug 2025 
 
-Jorrit shared a [https://globalbioticinteractions.org/euroappa](https://globalbioticinteractions.org/euroappa) page on which the DMP draft and meeting notes are linked and versioned. Jeroen noted that we should check whether the DMP and associated meeting notes are suited to be openly accessible.
+Jorrit shared a [https\://globalbioticinteractions.org/euroappa](https://globalbioticinteractions.org/euroappa) page on which the DMP draft and meeting notes are linked and versioned. Jeroen noted that we should check whether the DMP and associated meeting notes are suited to be openly accessible.
 
 The attendees went over the DMP draft and had various discussions updating the draft accordingly.
 
@@ -172,11 +297,11 @@ Laura Elisabet Drivdal (LD), Nicola Gallai (NG), Nilgun Kulan (NK), Lorraine Bal
 
 **Link to DMP:** 
 
-[https://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0](https://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0)
+[https\://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0](https://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0)
 
 **Next Meeting: August 4-8, 2025**
 
-* Polling: [https://framadate.org/NgnXl51S1sJMoJ2J](https://framadate.org/NgnXl51S1sJMoJ2J)
+* Polling: [https\://framadate.org/NgnXl51S1sJMoJ2J](https://framadate.org/NgnXl51S1sJMoJ2J)
 
 **Agenda (Laura D.):**
 
@@ -195,11 +320,11 @@ Laura Elisabet Drivdal (LD), Nicola Gallai (NG), Nilgun Kulan (NK), Lorraine Bal
 
 **Link to DMP:** 
 
-[https://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0](https://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0)
+[https\://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0](https://docs.google.com/document/d/1eRsXw-bSWmz9mI1v1HHKdJez11sbjTsBtWsknAdkDF0/edit?tab=t.0)
 
 **Next Meeting: August 4-8, 2025**
 
-* Polling: [https://framadate.org/NgnXl51S1sJMoJ2J](https://framadate.org/NgnXl51S1sJMoJ2J)
+* Polling: [https\://framadate.org/NgnXl51S1sJMoJ2J](https://framadate.org/NgnXl51S1sJMoJ2J)
 
 **Agenda (Laura D.):**
 
@@ -327,5 +452,5 @@ Laura Elisabet Drivdal (LD), Nicola Gallai (NG), Nilgun Kulan (NK), Lorraine Bal
 
 * Fill in the poll to find the best date in the **first week of August (please answer before July 11, Friday)**:
 
-[https://framadate.org/NgnXl51S1sJMoJ2J](https://framadate.org/NgnXl51S1sJMoJ2J)
+[https\://framadate.org/NgnXl51S1sJMoJ2J](https://framadate.org/NgnXl51S1sJMoJ2J)
 

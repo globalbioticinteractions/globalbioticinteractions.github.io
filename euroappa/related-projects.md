@@ -4,14 +4,14 @@ List of Various Initiatives
 1. Soil Dependent Pollinators (ProPollSoil) \- New project led by Sarah Leonhardt \- pollinator-relevant soil  data to be integrated into EurAPPA  
 2. VALOR \- Sister project of BUTTERFLY (Coordinator Tom Breeze) \- Currently celebrating their Kick-Off. Sharing efforts on other data on pollinator networks. (website? grant project page?)  
 3. AGRI4Poll \-  (Coordinator Adam VANBERGEN)  
-4. EU Pollinator Hub / EFSA owns it [https://github.com/globalbioticinteractions/globalbioticinteractions/issues/991](https://github.com/globalbioticinteractions/globalbioticinteractions/issues/991) and EU Pollinator Hub \- [https://pollinatorhub.eu](https://pollinatorhub.eu) and the APP [https://app.pollinatorhub.eu](https://app.pollinatorhub.eu)   
-5. SafeGuard [https://github.com/globalbioticinteractions/globalbioticinteractions/issues/989](https://github.com/globalbioticinteractions/globalbioticinteractions/issues/989) Safeguarding European wild pollinators  
+4. EU Pollinator Hub / EFSA owns it [https\://github.com/globalbioticinteractions/globalbioticinteractions/issues/991](https://github.com/globalbioticinteractions/globalbioticinteractions/issues/991) and EU Pollinator Hub \- [https\://pollinatorhub.eu](https://pollinatorhub.eu) and the APP [https\://app.pollinatorhub.eu](https://app.pollinatorhub.eu)   
+5. SafeGuard [https\://github.com/globalbioticinteractions/globalbioticinteractions/issues/989](https://github.com/globalbioticinteractions/globalbioticinteractions/issues/989) Safeguarding European wild pollinators  
 6. EU Pollinator Information Hive  
-7. Leon Marshall’s project (“Beeconnected: decoding interactions in space and time through predictive ecology”) [https://www.nwo.nl/en/projects/viveni222141](https://www.nwo.nl/en/projects/viveni222141)  
-8. B-Good \- [https://b-good-project.eu/](https://b-good-project.eu/)  Pan-European Assessment, Monitoring, and Mitigation of Stressors on the Health of Bees (EC H2020)  
-9. PoshBee \- [https://poshbee.eu/](https://poshbee.eu/)   
-10. EUPoMS \- [https://wikis.ec.europa.eu/pages/viewpage.action?pageId=23462107](https://wikis.ec.europa.eu/pages/viewpage.action?pageId=23462107) Design of the European Pollinator Monitoring Scheme (EU DG ENV)  
-11. eBMS \- [https://butterfly-monitoring.net/](https://butterfly-monitoring.net/)   
+7. Leon Marshall’s project (“Beeconnected: decoding interactions in space and time through predictive ecology”) [https\://www\.nwo.nl/en/projects/viveni222141](https://www.nwo.nl/en/projects/viveni222141)  
+8. B-Good \- [https\://b-good-project.eu/](https://b-good-project.eu/)  Pan-European Assessment, Monitoring, and Mitigation of Stressors on the Health of Bees (EC H2020)  
+9. PoshBee \- [https\://poshbee.eu/](https://poshbee.eu/)   
+10. EUPoMS \- [https\://wikis.ec.europa.eu/pages/viewpage.action?pageId=23462107](https://wikis.ec.europa.eu/pages/viewpage.action?pageId=23462107) Design of the European Pollinator Monitoring Scheme (EU DG ENV)  
+11. eBMS \- [https\://butterfly-monitoring.net/](https://butterfly-monitoring.net/)   
 12. Nordic Pollinator Project \- coordinated by KEMI  
 13. [STEP](http://www.step-project.net/): Status and Trends of European Pollinators (Coordinator, EU Framework 7\)  
 14. B-THENET  
@@ -19,14 +19,14 @@ List of Various Initiatives
 16. iPOL-ERA  
 17. Better-B  
 18. ApiGuards \-   
-19. WorldFAIR \- [https://worldfair-project.eu/agricultural-biodiversity/](https://worldfair-project.eu/agricultural-biodiversity/)   
-20. PollinERA \- [https://pollinera-horizon.eu/](https://pollinera-horizon.eu/)   
-21. WildPosh \- [https://wildposh.eu/](https://wildposh.eu/) Pan-European assessment, monitoring, and mitigation of chemical stressors on the health of wild pollinators (Horizon EU)  
+19. WorldFAIR \- [https\://worldfair-project.eu/agricultural-biodiversity/](https://worldfair-project.eu/agricultural-biodiversity/)   
+20. PollinERA \- [https\://pollinera-horizon.eu/](https://pollinera-horizon.eu/)   
+21. WildPosh \- [https\://wildposh.eu/](https://wildposh.eu/) Pan-European assessment, monitoring, and mitigation of chemical stressors on the health of wild pollinators (Horizon EU)  
 22. BUTTERFLY  
-23. Pollinator Academy \- [https://pollinatoracademy.eu/](https://pollinatoracademy.eu/)   
+23. Pollinator Academy \- [https\://pollinatoracademy.eu/](https://pollinatoracademy.eu/)   
 24. COLOSS  
-25. SURPASS \- [https://bee-surpass.org/](https://bee-surpass.org/)  
-26. RestPoll \- [https://restpoll.eu/](https://restpoll.eu/)   
+25. SURPASS \- [https\://bee-surpass.org/](https://bee-surpass.org/)  
+26. RestPoll \- [https\://restpoll.eu/](https://restpoll.eu/)   
 27. [DRUID](https://druidproject.org.uk/): Drivers and Repercussions of UK Insect Declines (NERC)  
 28. [EuropaBON](https://europabon.org/): Europa Biodiversity Observation Network: integrating data streams to support policy (EU H2020)  
 29. [Showcase](https://showcase-project.eu/about): Showcasing synergies between agriculture, biodiversity and ecosystem services to help farmers capitalising on native biodiversity (EU H2020)  
