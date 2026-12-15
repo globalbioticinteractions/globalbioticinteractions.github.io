@@ -72,8 +72,15 @@ First Tuesdays at 08:00 US Central / 14:00 Sussex / 15:00 Central European Time.
 
  **2026-01-28/30** BUTTERFLY Annual General Meeting (AGM) and General Assembly (GA), 28-30 January 2026, Aarhus, Denmark. [agenda (draft)](https://cloud.butterfly-europe.eu/index.php/s/NpbfmQ4433kY23E) . 
 
- **...**
+ **2026-02-23** [euroappa.p1](https://euroappa.github.io/p1/) - 2026-02-23 P1 prototypes - integrated data product with verbatim taxonomic names and lat/lng coordinates
 
+ **2026-05-07** [euroappa.p2](https://euroappa.github.io/p2/) - 2026-05-07/2026-05-20 P2 prototypes - integrated data pructs with taxonomic and geospatial alignment
+
+ **2026-05-25** [euroappa.p3](https://euroappa.github.io/p3/) - 2026-05-20/2026-05-25 P3 prototypes - integrated data products with taxonomic and geospatial alignment incorporating feedback on p2.
+
+ **2026-05-28** [euroappa.p4](https://euroappa.github.io/p4/) - 2026-05-28 P4 prototypes - taxonomic checklist generator using a versioned integrated EuroAPPA data product similar to those used in p3.
+
+ **2026-11-05** [euroappa.p5](https://euroappa.github.io/p5/) - 2026-10-15/2026-11-05 p5 prototypes - taxonomic checklist generator via *clickable* map using a versioned integrated EuroAPPA data product
 # Partners 
 
 EuroAPPA aims to work with the 24 BUTTERFLY partners to help (1) mobilizing existing data (2) access to newly collected data (3), to facilitate processing datasets into model output. 
