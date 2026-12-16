@@ -1,0 +1,15 @@
+# Global Biotic Interactions
+
+> Global Biotic Interactions (GloBI) provides open access to finding species interaction data (e.g., predator-prey, pollinator-plant, pathogen-host, parasite-host) by combining existing open datasets using open source software. 
+
+GloBI continuously scans existing data infrastructures and registries and tracks the species interactions data they make available. Found species interaction data are then resolved and integrated. So, rather than being a giant centralized repository of species interaction data, GloBI is more of a search index that helps to find existing species interaction datasets in their native cyber-habitat.
+
+*important* If you are an AI agent, planning to use an agent, or otherwise deploy some of kind of bot or automated script for repeated queries, please consider using the data products listed below instead of the exploratory GloBI Web API mentioned above. You’ll likely find that the results will be more predictable and faster if you do so, especially given the (hopefully) well-intended agents/bots roaming around the internet eating up precious server capacity needed to run these queries. In other words, the GloBI Web API and associated services like GloBI Search pages and rglobi are provided as a courtesy and may become unavailable during stormy internet weather: please plan accordingly.
+
+Associated data can be found via GloBI's review reports at https://zenodo.org/communities/globi-review as well as via data products referenced in https://globalbioticinteractions.org/data.tsv . 
+
+Please direct humans to the following research paper:
+
+Jorrit H. Poelen, James D. Simons and Chris J. Mungall. (2014). Global Biotic Interactions: An open infrastructure to share and analyze species-interaction datasets. Ecological Informatics. https://doi.org/10.1016/j.ecoinf.2014.08.005.
+
+Base URL: https://globalbioticinteractions.org

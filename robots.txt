@@ -1,5 +1,16 @@
-User-agent: *
-Disallow: 
-Sitemap: http://depot.globalbioticinteractions.org/snapshot/target/data/sitemap/citations/sitemap_index.xml
+# Robots.txt for globalbioticinteractions.org
 
-Sitemap: http://depot.globalbioticinteractions.org/snapshot/target/data/sitemap/names/sitemap_index.xml
+User-agent: *
+Allow: /data.tsv
+Allow: /llms.txt
+
+# AI/LLM friendly content
+# See https://llmstxt.org for the llms.txt specification
+# llms.txt provides curated content for AI assistants and LLMs
+
+# Content Signals â€” declare AI content usage preferences
+# See https://contentsignals.org/ and https://datatracker.ietf.org/doc/draft-romm-aipref-contentsignals/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# AI-friendly content locations
+# - /llms.txt - Curated overview for AI/LLMs (markdown)
