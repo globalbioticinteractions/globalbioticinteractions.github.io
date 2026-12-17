@@ -43,8 +43,11 @@ MicrobeNet^Net
  **2026-11-25** - Upgrade GlobalFungi v5 -> v6 data archive prompted by a 2026-11-24 email release annoucement by Petr Baldrian and their team. See [https://globalfungi.com](https://globalfungi.com) and derived data products [https://github.com/globalbioticinteractions/globalfungi](https://github.com/globalbioticinteractions/globalfungi) .
 
 > From: Baldrian Petr <xxxx@xxxx>
+>
 > To: "info@globalfungi.com" <info@globalfungi.com>
+>
 > Subject: GlobalFungi Database - Release 6 online
+>
 > Date: Tue, 24 Nov 2026 21:29:52 +0000
 >
 > Dear colleague,
