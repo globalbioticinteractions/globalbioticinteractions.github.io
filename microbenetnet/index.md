@@ -40,6 +40,28 @@ MicrobeNet^Net
 
  **2026-08-14** - Publish a new version of MicrobeNetNet data review corpus as part of NSF report message input - Poelen, J. H. (2026). MicrobeNetNet Dataset Review Corpus and Associated Data Products hash://md5/5981a37a16c25204dc18d9188f185b19 hash://sha256/7448991edd5f79db02519a5b3d4691c50a60c02f45d40f087402a7a492da3a3e [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21940611 .
 
+ **2026-11-25** - Upgrade GlobalFungi v5 -> v6 data archive prompted by a 2026-11-24 email release annoucement by Petr Baldrian and their team. See [https://globalfungi.com](https://globalfungi.com) and derived data products [https://github.com/globalbioticinteractions/globalfungi](https://github.com/globalbioticinteractions/globalfungi) .
+
+> From: Baldrian Petr <xxxx@xxxx>
+> To: "info@globalfungi.com" <info@globalfungi.com>
+> Subject: GlobalFungi Database - Release 6 online
+> Date: Tue, 24 Nov 2026 21:29:52 +0000
+>
+> Dear colleague,
+>
+> The GlobalFungi team is happy to announce that the GlobalFungi Release 6 is=
+> online now.
+>
+> What is new:
+>
+> Studies included in the GlobalFungi database: 1 017
+> Samples included: 121 054
+> Total number of ITS sequences: 6 424 798 677
+>
+> Faster user interface with updated map displays and multiple data filtering options
+> Possibility to access GlobalFungi content using API
+> [...] 
+
 # Dataset Review
 
 To help better understand existing fungal-plant interaction datasets, MicroNet^Net aims to better connect and use these existing datasets. The list below contains the list of dataset selected for review.
